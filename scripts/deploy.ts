@@ -11,15 +11,15 @@ const apiUrl = process.env.SCREEPS_API_URL ?? "https://screeps.com";
 const branch = process.env.SCREEPS_BRANCH ?? "default";
 const code = await readFile("dist/main.cjs", "utf8");
 
-const res = await fetch(`${apiUrl}/api/user/code`, {
+const response = await fetch(`${apiUrl}/api/user/code`, {
 	method: "POST",
 	headers: { "Content-Type": "application/json", "X-Token": token },
 	body: JSON.stringify({ branch, modules: { main: code } }),
 });
 
-const body = await res.text();
-if (!res.ok) {
-	console.error(`Upload failed (${res.status}): ${body}`);
+const body = await response.text();
+if (!response.ok) {
+	console.error(`Upload failed (${response.status}): ${body}`);
 	process.exit(1);
 }
 
