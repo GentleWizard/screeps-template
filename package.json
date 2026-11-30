@@ -1,19 +1,20 @@
 {
-	"name": "screeps",
-	"private": true,
-	"type": "module",
-	"scripts": {
-		"build": "vp pack",
-		"deploy": "vp run build && node ./scripts/deploy.ts"
-	},
-	"dependencies": {
-		"@types/screeps": "^3.4.0"
-	},
-	"devDependencies": {
-		"@types/bun": "1.4.4",
-		"@types/node": "^26.6.6",
-		"typescript": "^7.0.2",
-		"vite": "npm:@voidzero-dev/vite-plus-core@1.6.0",
-		"vite-plus": "1.6.0"
-	}
+    "name": "screeps",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "vp pack",
+        "deploy": "vp run build && node ./scripts/deploy.ts",
+        "fix": "vp check --fix"
+    },
+    "dependencies": {
+        "@types/screeps": "^3.4.0"
+    },
+    "devDependencies": {
+        "@types/bun": "1.4.4",
+        "@types/node": "^26.6.6",
+        "typescript": "^7.0.2",
+        "vite": "npm:@voidzero-dev/vite-plus-core@1.6.0",
+        "vite-plus": "1.6.0"
+    }
 }

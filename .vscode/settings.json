@@ -1,4 +1,4 @@
 {
-    "cSpell.words": ["SCREEPS", "upgrader"],
-    "js/ts.tsdk.path": "node_modules\\typescript"
+	"cSpell.words": ["SCREEPS", "upgrader"],
+	"js/ts.tsdk.path": "node_modules\\typescript"
 }

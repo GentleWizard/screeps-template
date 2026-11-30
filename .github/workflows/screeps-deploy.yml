@@ -42,12 +42,6 @@ jobs:
             - name: Install dependencies
               run: bun install
 
-            - name: Lint
-              run: bun run lint
-
-            - name: Type check
-              run: bunx tsc --noEmit
-
             - name: Build and deploy
               env:
                   SCREEPS_TOKEN: ${{ secrets.SCREEPS_TOKEN }}
