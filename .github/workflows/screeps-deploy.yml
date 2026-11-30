@@ -2,8 +2,6 @@ name: Deploy to Screeps
 
 on:
     push:
-        branches-ignore:
-            - template
         paths:
             - "src/**"
             - "scripts/**"
